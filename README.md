@@ -1,11 +1,28 @@
 # Where and When Toronto Rides: Bike Share Demand in Space and Time, 2019–2025
 
+**[Interactive project page](https://zieadkaddoura.dev/projects/bike-share/)** · [zieadkaddoura.dev](https://zieadkaddoura.dev)
+
 How does Bike Share Toronto use differ between downtown and the suburbs, and what explains the gap? From **33.9 million trips at 1,104 stations**, suburban stations make up a third of the network but **3.7% of trips**. Nearby stations, attractions, parks, cycling habits and neighbourhood need account for about half of the gap (on the log scale). New bike lanes showed **no detectable effect** on nearby stations.
 
 <p align="center">
   <img src="figures/ehsa_2023_2025.png" width="820" alt="Map of Toronto Bike Share stations by emerging hot spot category, 2023 to 2025: hot spots cluster in the downtown core and cold spots ring the suburbs">
   <br><sub>Emerging Hot Spot Analysis, 618 stations over 36 months. Each month is compared with the same month citywide.</sub>
 </p>
+
+## Research
+
+**Question.** Do suburban stations follow the same space-time demand patterns as downtown ones, and how much of the difference do bike lanes and other local factors explain?
+
+**The gap.** The main station-level study of Toronto ([El-Assi et al. 2017](https://doi.org/10.1007/s11116-015-9669-z)) covers the early system: 80 stations, all downtown. The network has since passed 1,000 stations and reached the suburbs.
+
+| What the literature shows | What it decided here |
+|---|---|
+| Nearby stations, transit and cycling facilities raise use in Toronto and [Montreal](https://doi.org/10.1016/j.jtrangeo.2014.01.013) | Distance to lanes and transit, and station count, are in the regression |
+| Most use comes from within 300 m of a station ([Kabra et al. 2020](https://doi.org/10.1287/mnsc.2019.3407)) | 300 m treatment zone, and a 300 m check on the 500 m factors |
+| Rush-hour and weekend indices separate commuting from leisure ([Miranda-Moreno et al. 2013](https://trec.pdx.edu/sites/default/files/Miranda-Moreno2013Patterns.pdf)) | Commuter, leisure and mixed labels |
+| Hourly usage shape reveals what an area is for ([Côme & Oukhellou 2014](https://doi.org/10.1145/2560188)) | Time series clustering of hourly profiles |
+
+More studies, including one that disagrees with our results, are in [`docs/literature.md`](docs/literature.md).
 
 ## Data
 
@@ -47,18 +64,12 @@ Every Bike Share trip from 2019 to 2025 (34.0 million read, 99.7% kept), plus bi
 
 More detail is in [`docs/limitations.md`](docs/limitations.md).
 
-## Background and references
-
-- El-Assi, Mahmoud & Habib (2017), [Built environment, weather and bike sharing in Toronto](https://doi.org/10.1007/s11116-015-9669-z)
-- Faghih-Imani et al. (2014), [Land use, urban form and BIXI flows in Montreal](https://doi.org/10.1016/j.jtrangeo.2014.01.013)
-- Kabra, Belavina & Girotra (2020), [Bike-share systems: accessibility and availability](https://doi.org/10.1287/mnsc.2019.3407)
-- Côme & Oukhellou (2014), [Clustering bike share stations by hourly use](https://doi.org/10.1145/2560188)
-
 ## Team and contributions
 
 Ziead Kaddoura (group leader), Hamza Alkhatib, Jasper Young, Muhammad Hasan and Adam El-Falou. GGR444 Space-Time Data Analysis, University of Toronto Mississauga, Fall 2026.
 
 **My contribution (Ziead Kaddoura):**
+- Reviewed studies on bike share demand and the built environment to frame the question and choose the explanatory variables.
 - Led the group and built the ArcGIS project and the downtown/suburb zones.
 - Ran the Emerging Hot Spot Analysis.
 - Built the regression and its extra factors, and the per-year distances to lanes and transit with Muhammad.
