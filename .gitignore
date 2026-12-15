@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+# raw downloads (see data/README.md)
+data/raw/
+data/clean/bike_lanes_2952/
+# ArcGIS Pro
+*.gdb/
+*.aprx
+*.atbx
+*.lock
+*.nc
+*.shp.xml

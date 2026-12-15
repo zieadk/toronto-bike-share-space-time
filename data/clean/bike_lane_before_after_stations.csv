@@ -1,0 +1,246 @@
+corridor,install_year,station_id,group,dist_m,before,after
+Bloor St W,2020,7001,comparison,640.3,661.1,967.2
+Bloor St W,2020,7002,comparison,470.9,1044.2,1227.8
+Bloor St W,2020,7003,comparison,723.1,472.9,628.8
+Bloor St W,2020,7024,comparison,585.6,577.3,571.3
+Bloor St W,2020,7026,comparison,489.3,969.1,967.0
+Bloor St W,2020,7031,comparison,612.6,690.8,581.8
+Bloor St W,2020,7040,comparison,716.5,418.4,619.1
+Bloor St W,2020,7044,comparison,892.7,736.8,1086.1
+Bloor St W,2020,7058,comparison,733.7,561.0,444.1
+Bloor St W,2020,7066,comparison,792.1,728.8,799.6
+Bloor St W,2020,7084,comparison,834.8,276.9,310.7
+Bloor St W,2020,7086,treated,163.0,276.6,412.2
+Bloor St W,2020,7129,comparison,717.0,334.7,520.2
+Bloor St W,2020,7130,comparison,720.2,91.7,307.4
+Bloor St W,2020,7131,comparison,369.3,381.2,510.3
+Bloor St W,2020,7132,comparison,907.8,271.8,339.0
+Bloor St W,2020,7149,comparison,854.1,288.2,307.6
+Bloor St W,2020,7150,comparison,498.0,275.8,386.1
+Bloor St W,2020,7151,comparison,718.4,227.0,267.8
+Bloor St W,2020,7152,treated,30.9,410.9,458.4
+Bloor St W,2020,7153,comparison,383.4,574.1,847.6
+Bloor St W,2020,7156,treated,17.2,296.5,371.7
+Bloor St W,2020,7157,treated,115.0,213.3,193.6
+Bloor St W,2020,7163,comparison,954.1,706.2,1105.8
+Bloor St W,2020,7170,comparison,977.6,379.1,331.7
+Bloor St W,2020,7174,treated,80.0,211.0,293.9
+Bloor St W,2020,7178,treated,97.1,142.2,248.8
+Bloor St W,2020,7179,treated,242.5,266.2,291.7
+Bloor St W,2020,7180,treated,105.7,264.9,339.7
+Bloor St W,2020,7181,comparison,504.9,98.5,110.9
+Bloor St W,2020,7182,comparison,795.7,209.5,192.1
+Bloor St W,2020,7183,comparison,850.0,252.8,309.8
+Bloor St W,2020,7190,comparison,637.3,884.8,698.3
+Bloor St W,2020,7192,comparison,656.2,400.6,440.0
+Bloor St W,2020,7205,comparison,884.7,350.5,414.7
+Bloor St W,2020,7208,comparison,978.3,453.4,421.2
+Bloor St W,2020,7221,treated,92.7,143.3,166.6
+Bloor St W,2020,7223,treated,21.8,146.2,171.2
+Bloor St W,2020,7224,treated,7.0,233.4,261.3
+Bloor St W,2020,7229,comparison,335.2,72.1,117.8
+Bloor St W,2020,7234,comparison,658.5,197.9,291.8
+Bloor St W,2020,7237,comparison,559.2,186.5,290.2
+Bloor St W,2020,7238,comparison,939.2,128.2,189.8
+Bloor St W,2020,7239,comparison,595.3,553.6,693.1
+Bloor St W,2020,7240,treated,17.5,443.8,777.9
+Bloor St W,2020,7241,comparison,587.3,478.1,315.2
+Bloor St W,2020,7247,comparison,562.6,137.2,173.3
+Bloor St W,2020,7250,comparison,966.0,734.3,723.2
+Bloor St W,2020,7265,comparison,470.5,158.6,220.2
+Bloor St W,2020,7271,comparison,858.3,547.0,776.0
+Bloor St W,2020,7272,comparison,505.4,425.8,798.1
+Bloor St W,2020,7285,comparison,894.9,766.8,796.8
+Bloor St W,2020,7296,comparison,511.0,158.3,305.3
+Bloor St W,2020,7297,comparison,368.6,135.7,190.5
+Bloor St W,2020,7311,comparison,876.1,693.5,1146.2
+Bloor St W,2020,7369,comparison,977.0,152.6,260.4
+Bloor St W,2022,7152,comparison,501.7,458.4,664.2
+Bloor St W,2022,7174,treated,8.4,293.9,687.4
+Bloor St W,2022,7178,treated,95.2,248.8,519.9
+Bloor St W,2022,7180,comparison,424.1,339.7,628.8
+Bloor St W,2022,7181,comparison,636.9,110.9,210.7
+Bloor St W,2022,7182,comparison,811.2,192.1,134.4
+Bloor St W,2022,7183,comparison,993.4,309.8,336.7
+Bloor St W,2022,7196,comparison,721.3,230.8,427.7
+Bloor St W,2022,7223,comparison,645.4,171.2,388.2
+Bloor St W,2022,7229,comparison,335.2,117.8,267.4
+Bloor St W,2022,7234,comparison,660.5,291.8,409.0
+Bloor St W,2022,7237,comparison,630.7,290.2,473.2
+Bloor St W,2022,7238,comparison,939.1,189.8,341.7
+Bloor St W,2022,7240,comparison,715.7,777.9,1552.7
+Bloor St W,2022,7265,comparison,470.4,220.2,207.8
+Bloor St W,2022,7360,comparison,683.3,236.2,563.4
+Bloor St W,2022,7437,comparison,414.3,361.1,802.3
+Bloor St W,2022,7441,comparison,998.6,213.2,415.8
+Bloor St W,2022,7476,comparison,958.9,203.9,383.3
+Bloor St W,2022,7477,comparison,772.7,53.2,138.1
+Bloor St W,2022,7521,comparison,590.8,284.7,512.6
+Bloor St W,2022,7522,comparison,633.1,138.4,295.0
+Bloor St W,2022,7627,comparison,884.9,311.0,705.3
+Bloor St W,2022,7654,comparison,934.6,158.3,256.4
+Bloor St W,2022,7656,comparison,495.6,350.8,432.2
+Bloor St W,2022,7666,comparison,948.4,163.8,257.8
+Bloor St W,2023,7086,comparison,860.4,419.6,315.1
+Bloor St W,2023,7221,comparison,940.1,220.9,286.2
+Bloor St W,2023,7224,comparison,945.4,248.4,426.2
+Bloor St W,2023,7438,comparison,773.4,175.2,281.8
+Bloor St W,2023,7460,comparison,923.7,147.3,161.8
+Bloor St W,2023,7466,treated,185.3,300.4,459.2
+Bloor St W,2023,7479,treated,53.0,181.0,169.1
+Bloor St W,2023,7480,treated,66.2,219.3,281.7
+Bloor St W,2023,7559,comparison,761.8,107.0,154.1
+Bloor St W,2023,7635,comparison,987.7,142.2,228.3
+Bloor St W,2023,7636,treated,10.6,62.1,91.6
+Bloor St W,2023,7658,treated,27.7,178.6,154.2
+University Ave,2020,7001,comparison,797.1,661.1,967.2
+University Ave,2020,7004,treated,24.9,462.1,397.7
+University Ave,2020,7005,treated,214.8,745.9,505.2
+University Ave,2020,7006,comparison,401.0,1549.1,1591.1
+University Ave,2020,7007,comparison,647.4,1102.9,1246.2
+University Ave,2020,7012,treated,270.6,864.0,815.8
+University Ave,2020,7013,comparison,864.3,648.8,911.2
+University Ave,2020,7015,comparison,403.6,1025.2,431.3
+University Ave,2020,7017,comparison,501.9,1308.7,1437.4
+University Ave,2020,7018,comparison,821.0,962.9,1068.4
+University Ave,2020,7019,comparison,540.2,899.6,472.1
+University Ave,2020,7020,comparison,792.5,1234.3,888.6
+University Ave,2020,7021,comparison,399.9,978.4,827.3
+University Ave,2020,7022,treated,63.9,1401.2,1124.8
+University Ave,2020,7026,comparison,674.5,969.1,967.0
+University Ave,2020,7027,comparison,457.2,1138.5,1262.3
+University Ave,2020,7028,comparison,998.9,956.0,994.2
+University Ave,2020,7038,comparison,568.5,1366.2,1427.2
+University Ave,2020,7039,treated,77.3,501.6,353.2
+University Ave,2020,7041,comparison,493.3,655.2,698.4
+University Ave,2020,7044,comparison,928.3,736.8,1086.1
+University Ave,2020,7045,comparison,841.9,766.8,800.0
+University Ave,2020,7057,comparison,335.0,924.2,413.3
+University Ave,2020,7058,comparison,881.1,561.0,444.1
+University Ave,2020,7066,comparison,634.2,728.8,799.6
+University Ave,2020,7069,comparison,740.3,654.3,631.2
+University Ave,2020,7074,comparison,995.7,441.3,491.8
+University Ave,2020,7077,comparison,611.7,934.3,664.0
+University Ave,2020,7079,comparison,907.6,569.2,1193.6
+University Ave,2020,7089,comparison,911.2,817.4,1354.1
+University Ave,2020,7102,comparison,315.3,1198.2,1050.4
+University Ave,2020,7161,comparison,447.4,593.1,439.1
+University Ave,2020,7162,comparison,356.3,516.8,593.8
+University Ave,2020,7163,comparison,696.2,706.2,1105.8
+University Ave,2020,7164,comparison,648.3,666.3,852.7
+University Ave,2020,7170,comparison,901.3,379.1,331.7
+University Ave,2020,7190,comparison,747.5,884.8,698.3
+University Ave,2020,7202,treated,223.4,797.2,497.4
+University Ave,2020,7235,comparison,379.3,709.8,1102.0
+University Ave,2020,7248,comparison,776.1,832.7,870.4
+University Ave,2020,7250,comparison,535.5,734.3,723.2
+University Ave,2020,7257,treated,102.8,968.5,860.2
+University Ave,2020,7263,treated,255.7,621.7,1078.1
+University Ave,2020,7268,comparison,826.3,235.2,167.8
+University Ave,2020,7269,comparison,609.6,584.5,815.2
+University Ave,2020,7270,comparison,924.6,394.5,357.8
+University Ave,2020,7271,comparison,650.4,547.0,776.0
+University Ave,2020,7272,comparison,827.3,425.8,798.1
+University Ave,2020,7275,comparison,503.4,729.5,792.3
+University Ave,2020,7282,comparison,481.4,1061.9,693.3
+University Ave,2020,7284,treated,135.9,782.5,533.4
+University Ave,2020,7285,comparison,976.7,766.8,796.8
+University Ave,2020,7292,comparison,941.2,771.0,819.2
+University Ave,2020,7320,comparison,454.2,588.8,363.7
+University Ave,2020,7321,comparison,455.2,1051.1,642.0
+University Ave,2020,7333,comparison,758.1,1010.8,726.8
+University Ave,2020,7334,treated,267.6,530.5,289.6
+University Ave,2020,7375,comparison,823.1,538.4,686.1
+University Ave,2020,7382,treated,102.6,1239.6,1039.4
+University Ave,2020,7386,treated,271.0,517.9,483.8
+University Ave,2020,7389,comparison,506.2,680.2,1422.8
+University Ave,2020,7391,comparison,655.4,850.6,991.4
+University Ave,2022,7005,treated,136.0,505.2,1075.7
+University Ave,2022,7012,comparison,795.3,815.8,1738.0
+University Ave,2022,7013,comparison,709.6,911.2,24.0
+University Ave,2022,7017,comparison,505.5,1437.4,69.3
+University Ave,2022,7018,comparison,579.9,1068.4,1231.9
+University Ave,2022,7020,comparison,896.6,888.6,1004.2
+University Ave,2022,7021,comparison,548.5,827.3,1488.1
+University Ave,2022,7022,treated,228.5,1124.8,2725.4
+University Ave,2022,7027,comparison,769.5,1262.3,2004.8
+University Ave,2022,7038,comparison,867.3,1427.2,2982.4
+University Ave,2022,7039,comparison,441.5,353.2,615.8
+University Ave,2022,7041,comparison,902.3,698.4,2268.7
+University Ave,2022,7043,comparison,764.3,1632.5,1755.4
+University Ave,2022,7054,comparison,842.7,954.8,1193.3
+University Ave,2022,7057,treated,117.7,413.3,823.2
+University Ave,2022,7069,comparison,803.1,631.2,1173.6
+University Ave,2022,7076,comparison,753.9,2979.0,3620.2
+University Ave,2022,7102,comparison,337.0,1050.4,2405.2
+University Ave,2022,7175,comparison,975.2,2173.2,1577.9
+University Ave,2022,7217,comparison,664.4,1258.3,1781.3
+University Ave,2022,7257,comparison,704.7,860.2,1706.4
+University Ave,2022,7263,comparison,998.3,1078.1,1797.1
+University Ave,2022,7269,comparison,829.4,815.2,1841.5
+University Ave,2022,7284,treated,6.1,533.4,1283.3
+University Ave,2022,7320,treated,154.7,363.7,699.9
+University Ave,2022,7321,treated,160.4,642.0,1508.1
+University Ave,2022,7334,treated,107.4,289.6,622.3
+University Ave,2022,7375,comparison,708.9,686.1,1299.2
+University Ave,2022,7382,treated,91.8,1039.4,146.4
+University Ave,2022,7386,comparison,877.5,483.8,917.1
+University Ave,2022,7391,comparison,879.6,991.4,1991.4
+University Ave,2022,7407,treated,206.7,280.4,23.2
+University Ave,2022,7467,comparison,394.8,1248.5,1714.3
+University Ave,2022,7468,comparison,314.7,548.7,717.6
+University Ave,2022,7469,treated,96.1,381.8,682.1
+University Ave,2022,7542,comparison,481.7,1271.4,2896.5
+University Ave,2022,7646,treated,126.1,602.1,1073.4
+University Ave,2022,7647,comparison,853.2,513.3,817.2
+University Ave,2022,7660,comparison,986.3,325.5,742.8
+University Ave,2024,7016,comparison,764.5,2738.4,3109.6
+University Ave,2024,7018,comparison,524.5,1231.9,2154.1
+University Ave,2024,7021,comparison,775.8,1488.1,1978.2
+University Ave,2024,7033,treated,266.3,3290.9,2611.6
+University Ave,2024,7043,comparison,687.2,1755.4,2312.8
+University Ave,2024,7052,comparison,351.3,1056.8,1637.0
+University Ave,2024,7054,comparison,811.5,1193.3,1151.6
+University Ave,2024,7069,comparison,969.8,1173.6,922.0
+University Ave,2024,7070,comparison,347.0,535.6,690.7
+University Ave,2024,7073,comparison,989.9,1174.9,1583.8
+University Ave,2024,7076,comparison,670.5,3620.2,4462.7
+University Ave,2024,7102,comparison,522.5,2405.2,2702.0
+University Ave,2024,7168,comparison,811.8,2290.0,2454.3
+University Ave,2024,7175,comparison,912.9,1577.9,1894.8
+University Ave,2024,7217,comparison,856.8,1781.3,2725.2
+University Ave,2024,7320,treated,72.0,699.9,1098.5
+University Ave,2024,7383,comparison,696.9,680.8,1154.9
+University Ave,2024,7398,comparison,479.6,1482.3,1854.0
+University Ave,2024,7467,comparison,320.0,1714.3,2088.1
+University Ave,2024,7468,treated,298.7,717.6,1046.5
+University Ave,2024,7542,comparison,710.5,2896.5,3137.5
+University Ave,2024,7684,comparison,667.8,939.3,1101.2
+Yonge St,2021,7001,comparison,542.9,668.8,1292.1
+Yonge St,2021,7006,comparison,996.8,1280.8,2697.8
+Yonge St,2021,7024,comparison,501.9,510.5,979.8
+Yonge St,2021,7026,comparison,437.9,796.0,1254.8
+Yonge St,2021,7031,comparison,568.1,634.8,695.8
+Yonge St,2021,7044,comparison,800.0,799.3,1257.8
+Yonge St,2021,7089,comparison,908.5,1001.3,1782.5
+Yonge St,2021,7129,comparison,583.4,421.2,705.1
+Yonge St,2021,7130,comparison,759.7,195.8,425.4
+Yonge St,2021,7131,comparison,914.0,417.6,630.9
+Yonge St,2021,7133,treated,21.8,206.9,422.1
+Yonge St,2021,7163,comparison,856.3,763.0,1361.7
+Yonge St,2021,7241,comparison,506.7,286.2,490.7
+Yonge St,2021,7271,comparison,760.3,532.0,1428.4
+Yonge St,2021,7272,comparison,407.5,508.8,1091.6
+Yonge St,2021,7279,comparison,384.9,186.8,110.0
+Yonge St,2021,7311,comparison,842.7,897.5,1405.7
+Yonge St,2021,7328,treated,26.3,205.8,369.4
+Yonge St,2021,7371,comparison,979.4,86.0,77.5
+Yonge St,2021,7376,comparison,328.7,330.7,222.8
+Yonge St,2021,7377,treated,189.6,141.7,142.0
+Yonge St,2021,7378,treated,2.2,247.8,274.5
+Yonge St,2021,7379,treated,20.5,327.0,327.8
+Yonge St,2021,7403,comparison,971.7,145.3,138.7
+Yonge St,2021,7409,comparison,347.4,892.1,1123.3
+Yonge St,2021,7424,comparison,692.3,297.6,211.4
+Yonge St,2021,7452,comparison,946.7,432.5,813.3
+Yonge St,2021,7453,comparison,898.7,662.9,757.8

@@ -1,0 +1,877 @@
+station_id,cluster,is_medoid,cluster_name
+7000,1,0,8 am peak
+7001,3,0,5 pm peak
+7002,3,0,5 pm peak
+7003,2,0,Evening
+7004,3,0,5 pm peak
+7005,3,0,5 pm peak
+7006,3,0,5 pm peak
+7007,3,0,5 pm peak
+7008,3,0,5 pm peak
+7009,3,0,5 pm peak
+7010,3,0,5 pm peak
+7011,1,0,8 am peak
+7012,3,0,5 pm peak
+7013,3,0,5 pm peak
+7014,1,0,8 am peak
+7015,3,0,5 pm peak
+7016,3,0,5 pm peak
+7017,1,0,8 am peak
+7018,2,0,Evening
+7019,3,0,5 pm peak
+7020,3,0,5 pm peak
+7021,3,0,5 pm peak
+7022,3,0,5 pm peak
+7023,1,0,8 am peak
+7024,1,0,8 am peak
+7025,1,0,8 am peak
+7026,3,0,5 pm peak
+7027,2,0,Evening
+7028,3,0,5 pm peak
+7029,3,0,5 pm peak
+7030,1,0,8 am peak
+7031,1,0,8 am peak
+7032,3,0,5 pm peak
+7033,1,0,8 am peak
+7034,3,0,5 pm peak
+7035,3,0,5 pm peak
+7036,3,0,5 pm peak
+7037,3,0,5 pm peak
+7038,2,0,Evening
+7039,3,0,5 pm peak
+7040,2,0,Evening
+7041,3,0,5 pm peak
+7042,1,0,8 am peak
+7043,2,0,Evening
+7044,1,0,8 am peak
+7045,3,0,5 pm peak
+7046,1,0,8 am peak
+7047,3,0,5 pm peak
+7048,3,0,5 pm peak
+7049,3,0,5 pm peak
+7050,1,0,8 am peak
+7051,1,0,8 am peak
+7052,3,0,5 pm peak
+7053,3,0,5 pm peak
+7054,1,0,8 am peak
+7055,1,0,8 am peak
+7056,3,0,5 pm peak
+7057,3,0,5 pm peak
+7058,3,0,5 pm peak
+7059,1,0,8 am peak
+7060,1,0,8 am peak
+7061,2,0,Evening
+7062,3,0,5 pm peak
+7063,3,0,5 pm peak
+7064,3,0,5 pm peak
+7065,1,0,8 am peak
+7066,3,0,5 pm peak
+7067,3,0,5 pm peak
+7068,3,0,5 pm peak
+7069,2,0,Evening
+7070,3,0,5 pm peak
+7071,1,0,8 am peak
+7072,1,0,8 am peak
+7073,1,0,8 am peak
+7074,3,0,5 pm peak
+7075,1,0,8 am peak
+7076,3,0,5 pm peak
+7077,3,0,5 pm peak
+7078,3,0,5 pm peak
+7079,1,0,8 am peak
+7083,3,0,5 pm peak
+7084,2,0,Evening
+7085,3,0,5 pm peak
+7086,2,0,Evening
+7087,1,0,8 am peak
+7088,3,0,5 pm peak
+7089,1,0,8 am peak
+7090,1,0,8 am peak
+7091,1,0,8 am peak
+7092,3,0,5 pm peak
+7093,1,0,8 am peak
+7094,1,0,8 am peak
+7095,3,0,5 pm peak
+7096,3,0,5 pm peak
+7097,1,0,8 am peak
+7098,1,0,8 am peak
+7099,1,0,8 am peak
+7100,1,0,8 am peak
+7101,1,0,8 am peak
+7102,3,0,5 pm peak
+7103,1,0,8 am peak
+7104,1,0,8 am peak
+7105,1,0,8 am peak
+7106,1,0,8 am peak
+7107,1,0,8 am peak
+7108,1,0,8 am peak
+7109,1,0,8 am peak
+7110,1,0,8 am peak
+7111,1,0,8 am peak
+7112,3,0,5 pm peak
+7113,1,0,8 am peak
+7114,1,0,8 am peak
+7115,1,0,8 am peak
+7116,1,0,8 am peak
+7117,1,0,8 am peak
+7118,3,0,5 pm peak
+7119,1,0,8 am peak
+7120,1,0,8 am peak
+7121,1,1,8 am peak
+7122,1,0,8 am peak
+7123,1,0,8 am peak
+7124,1,0,8 am peak
+7126,3,0,5 pm peak
+7127,1,0,8 am peak
+7128,3,0,5 pm peak
+7129,1,0,8 am peak
+7130,1,0,8 am peak
+7131,1,0,8 am peak
+7132,1,0,8 am peak
+7133,3,0,5 pm peak
+7134,3,0,5 pm peak
+7135,3,0,5 pm peak
+7136,1,0,8 am peak
+7137,1,0,8 am peak
+7138,1,0,8 am peak
+7139,1,0,8 am peak
+7140,1,0,8 am peak
+7141,1,0,8 am peak
+7142,1,0,8 am peak
+7143,1,0,8 am peak
+7144,1,0,8 am peak
+7146,1,0,8 am peak
+7147,3,0,5 pm peak
+7148,1,0,8 am peak
+7149,1,0,8 am peak
+7150,2,0,Evening
+7151,1,0,8 am peak
+7152,2,0,Evening
+7153,2,0,Evening
+7154,1,0,8 am peak
+7155,1,0,8 am peak
+7156,2,0,Evening
+7157,1,0,8 am peak
+7158,1,0,8 am peak
+7160,1,0,8 am peak
+7161,3,0,5 pm peak
+7162,3,0,5 pm peak
+7163,1,0,8 am peak
+7164,2,0,Evening
+7167,1,0,8 am peak
+7168,2,0,Evening
+7169,3,0,5 pm peak
+7170,3,0,5 pm peak
+7171,2,0,Evening
+7172,2,0,Evening
+7173,1,0,8 am peak
+7174,3,0,5 pm peak
+7175,2,1,Evening
+7176,1,0,8 am peak
+7177,1,0,8 am peak
+7178,3,0,5 pm peak
+7179,3,0,5 pm peak
+7180,3,0,5 pm peak
+7181,1,0,8 am peak
+7182,3,0,5 pm peak
+7183,1,0,8 am peak
+7184,1,0,8 am peak
+7188,1,0,8 am peak
+7189,3,0,5 pm peak
+7190,3,0,5 pm peak
+7191,2,0,Evening
+7192,1,0,8 am peak
+7193,1,0,8 am peak
+7194,3,0,5 pm peak
+7195,1,0,8 am peak
+7196,1,0,8 am peak
+7197,1,0,8 am peak
+7198,3,0,5 pm peak
+7199,1,0,8 am peak
+7202,3,0,5 pm peak
+7203,2,0,Evening
+7204,1,0,8 am peak
+7205,1,0,8 am peak
+7206,1,0,8 am peak
+7207,1,0,8 am peak
+7208,1,0,8 am peak
+7209,1,0,8 am peak
+7210,1,0,8 am peak
+7211,1,0,8 am peak
+7216,1,0,8 am peak
+7217,3,0,5 pm peak
+7220,2,0,Evening
+7221,1,0,8 am peak
+7222,2,0,Evening
+7223,3,0,5 pm peak
+7224,2,0,Evening
+7225,2,0,Evening
+7226,2,0,Evening
+7227,2,0,Evening
+7228,3,0,5 pm peak
+7229,1,0,8 am peak
+7230,1,0,8 am peak
+7231,1,0,8 am peak
+7232,1,0,8 am peak
+7233,1,0,8 am peak
+7234,1,0,8 am peak
+7235,1,0,8 am peak
+7236,1,0,8 am peak
+7237,1,0,8 am peak
+7238,1,0,8 am peak
+7239,2,0,Evening
+7240,1,0,8 am peak
+7241,1,0,8 am peak
+7242,2,0,Evening
+7243,3,0,5 pm peak
+7244,2,0,Evening
+7245,3,0,5 pm peak
+7246,3,0,5 pm peak
+7247,1,0,8 am peak
+7248,2,0,Evening
+7249,1,0,8 am peak
+7250,3,0,5 pm peak
+7251,3,0,5 pm peak
+7252,2,0,Evening
+7253,1,0,8 am peak
+7254,2,0,Evening
+7255,1,0,8 am peak
+7256,3,0,5 pm peak
+7257,3,0,5 pm peak
+7258,1,0,8 am peak
+7259,1,0,8 am peak
+7260,3,0,5 pm peak
+7261,3,0,5 pm peak
+7262,1,0,8 am peak
+7263,3,0,5 pm peak
+7264,3,0,5 pm peak
+7265,1,0,8 am peak
+7266,3,0,5 pm peak
+7267,1,0,8 am peak
+7268,3,0,5 pm peak
+7269,2,0,Evening
+7270,1,0,8 am peak
+7271,3,0,5 pm peak
+7272,2,0,Evening
+7273,1,0,8 am peak
+7274,3,0,5 pm peak
+7275,3,0,5 pm peak
+7276,3,0,5 pm peak
+7277,1,0,8 am peak
+7278,1,0,8 am peak
+7279,3,0,5 pm peak
+7280,1,0,8 am peak
+7281,1,0,8 am peak
+7282,3,0,5 pm peak
+7283,1,0,8 am peak
+7284,3,0,5 pm peak
+7285,2,0,Evening
+7286,1,0,8 am peak
+7287,1,0,8 am peak
+7288,2,0,Evening
+7289,2,0,Evening
+7291,1,0,8 am peak
+7292,1,0,8 am peak
+7293,3,0,5 pm peak
+7296,1,0,8 am peak
+7297,1,0,8 am peak
+7298,1,0,8 am peak
+7299,1,0,8 am peak
+7301,1,0,8 am peak
+7302,1,0,8 am peak
+7303,1,0,8 am peak
+7309,1,0,8 am peak
+7311,1,0,8 am peak
+7312,1,0,8 am peak
+7313,2,0,Evening
+7314,2,0,Evening
+7315,3,0,5 pm peak
+7316,1,0,8 am peak
+7317,2,0,Evening
+7318,2,0,Evening
+7319,2,0,Evening
+7320,1,0,8 am peak
+7321,1,0,8 am peak
+7322,1,0,8 am peak
+7323,3,0,5 pm peak
+7324,1,0,8 am peak
+7326,1,0,8 am peak
+7327,1,0,8 am peak
+7328,3,0,5 pm peak
+7329,3,0,5 pm peak
+7330,2,0,Evening
+7331,1,0,8 am peak
+7332,1,0,8 am peak
+7333,3,0,5 pm peak
+7334,3,0,5 pm peak
+7335,3,0,5 pm peak
+7336,1,0,8 am peak
+7337,3,0,5 pm peak
+7338,1,0,8 am peak
+7339,1,0,8 am peak
+7340,1,0,8 am peak
+7341,1,0,8 am peak
+7342,1,0,8 am peak
+7343,1,0,8 am peak
+7344,2,0,Evening
+7345,2,0,Evening
+7346,1,0,8 am peak
+7347,1,0,8 am peak
+7348,1,0,8 am peak
+7349,1,0,8 am peak
+7350,1,0,8 am peak
+7351,1,0,8 am peak
+7352,1,0,8 am peak
+7353,1,0,8 am peak
+7354,2,0,Evening
+7355,1,0,8 am peak
+7356,3,0,5 pm peak
+7357,2,0,Evening
+7358,3,0,5 pm peak
+7359,1,0,8 am peak
+7360,1,0,8 am peak
+7361,1,0,8 am peak
+7362,1,0,8 am peak
+7363,1,0,8 am peak
+7364,3,0,5 pm peak
+7365,3,0,5 pm peak
+7366,1,0,8 am peak
+7367,1,0,8 am peak
+7368,1,0,8 am peak
+7369,1,0,8 am peak
+7371,3,0,5 pm peak
+7372,3,0,5 pm peak
+7373,3,0,5 pm peak
+7374,3,0,5 pm peak
+7375,3,0,5 pm peak
+7376,1,0,8 am peak
+7377,1,0,8 am peak
+7378,3,0,5 pm peak
+7379,1,0,8 am peak
+7380,1,0,8 am peak
+7381,1,0,8 am peak
+7382,3,0,5 pm peak
+7383,1,0,8 am peak
+7384,3,0,5 pm peak
+7385,1,0,8 am peak
+7386,3,0,5 pm peak
+7387,1,0,8 am peak
+7388,3,0,5 pm peak
+7389,3,0,5 pm peak
+7391,2,0,Evening
+7392,1,0,8 am peak
+7395,1,0,8 am peak
+7398,3,0,5 pm peak
+7399,3,0,5 pm peak
+7400,2,0,Evening
+7402,1,0,8 am peak
+7403,1,0,8 am peak
+7404,1,0,8 am peak
+7406,3,0,5 pm peak
+7407,3,0,5 pm peak
+7408,3,0,5 pm peak
+7409,1,0,8 am peak
+7410,1,0,8 am peak
+7411,1,0,8 am peak
+7412,1,0,8 am peak
+7413,1,0,8 am peak
+7414,3,0,5 pm peak
+7415,3,0,5 pm peak
+7416,1,0,8 am peak
+7417,3,0,5 pm peak
+7418,3,0,5 pm peak
+7419,1,0,8 am peak
+7420,1,0,8 am peak
+7422,1,0,8 am peak
+7423,3,0,5 pm peak
+7424,1,0,8 am peak
+7425,1,0,8 am peak
+7426,2,0,Evening
+7427,2,0,Evening
+7428,2,0,Evening
+7429,3,0,5 pm peak
+7430,2,0,Evening
+7431,1,0,8 am peak
+7432,1,0,8 am peak
+7433,1,0,8 am peak
+7434,1,0,8 am peak
+7435,2,0,Evening
+7436,1,0,8 am peak
+7437,2,0,Evening
+7438,1,0,8 am peak
+7440,2,0,Evening
+7441,1,0,8 am peak
+7442,1,0,8 am peak
+7443,1,0,8 am peak
+7444,1,0,8 am peak
+7445,1,0,8 am peak
+7446,1,0,8 am peak
+7447,1,0,8 am peak
+7448,3,0,5 pm peak
+7449,3,0,5 pm peak
+7450,2,0,Evening
+7451,1,0,8 am peak
+7452,1,0,8 am peak
+7453,1,0,8 am peak
+7454,3,0,5 pm peak
+7455,2,0,Evening
+7456,1,0,8 am peak
+7457,3,0,5 pm peak
+7458,3,0,5 pm peak
+7459,1,0,8 am peak
+7460,2,0,Evening
+7461,2,0,Evening
+7462,3,1,5 pm peak
+7463,1,0,8 am peak
+7465,1,0,8 am peak
+7466,2,0,Evening
+7467,3,0,5 pm peak
+7468,3,0,5 pm peak
+7469,3,0,5 pm peak
+7470,3,0,5 pm peak
+7471,2,0,Evening
+7472,2,0,Evening
+7473,1,0,8 am peak
+7474,3,0,5 pm peak
+7475,1,0,8 am peak
+7476,3,0,5 pm peak
+7477,1,0,8 am peak
+7478,1,0,8 am peak
+7479,3,0,5 pm peak
+7480,3,0,5 pm peak
+7481,3,0,5 pm peak
+7482,3,0,5 pm peak
+7483,1,0,8 am peak
+7484,1,0,8 am peak
+7485,3,0,5 pm peak
+7486,3,0,5 pm peak
+7487,1,0,8 am peak
+7488,1,0,8 am peak
+7489,1,0,8 am peak
+7491,2,0,Evening
+7492,2,0,Evening
+7493,1,0,8 am peak
+7494,1,0,8 am peak
+7496,3,0,5 pm peak
+7497,3,0,5 pm peak
+7501,1,0,8 am peak
+7502,3,0,5 pm peak
+7503,1,0,8 am peak
+7504,1,0,8 am peak
+7505,1,0,8 am peak
+7506,1,0,8 am peak
+7508,1,0,8 am peak
+7509,3,0,5 pm peak
+7510,2,0,Evening
+7514,2,0,Evening
+7515,2,0,Evening
+7516,2,0,Evening
+7517,3,0,5 pm peak
+7518,2,0,Evening
+7519,1,0,8 am peak
+7520,1,0,8 am peak
+7521,2,0,Evening
+7522,1,0,8 am peak
+7523,1,0,8 am peak
+7524,1,0,8 am peak
+7525,3,0,5 pm peak
+7526,2,0,Evening
+7527,2,0,Evening
+7528,3,0,5 pm peak
+7529,1,0,8 am peak
+7530,1,0,8 am peak
+7531,1,0,8 am peak
+7533,1,0,8 am peak
+7534,1,0,8 am peak
+7535,1,0,8 am peak
+7536,1,0,8 am peak
+7537,1,0,8 am peak
+7538,1,0,8 am peak
+7539,1,0,8 am peak
+7540,3,0,5 pm peak
+7541,1,0,8 am peak
+7542,2,0,Evening
+7543,3,0,5 pm peak
+7544,3,0,5 pm peak
+7545,3,0,5 pm peak
+7546,3,0,5 pm peak
+7547,3,0,5 pm peak
+7548,1,0,8 am peak
+7549,1,0,8 am peak
+7551,1,0,8 am peak
+7552,3,0,5 pm peak
+7553,2,0,Evening
+7554,2,0,Evening
+7555,2,0,Evening
+7556,3,0,5 pm peak
+7557,2,0,Evening
+7558,1,0,8 am peak
+7559,1,0,8 am peak
+7560,3,0,5 pm peak
+7561,1,0,8 am peak
+7562,1,0,8 am peak
+7563,3,0,5 pm peak
+7564,1,0,8 am peak
+7565,2,0,Evening
+7566,2,0,Evening
+7567,2,0,Evening
+7568,1,0,8 am peak
+7569,2,0,Evening
+7570,1,0,8 am peak
+7571,1,0,8 am peak
+7572,1,0,8 am peak
+7575,1,0,8 am peak
+7576,1,0,8 am peak
+7577,1,0,8 am peak
+7578,1,0,8 am peak
+7579,3,0,5 pm peak
+7580,1,0,8 am peak
+7581,3,0,5 pm peak
+7582,1,0,8 am peak
+7583,2,0,Evening
+7584,2,0,Evening
+7585,2,0,Evening
+7586,2,0,Evening
+7587,2,0,Evening
+7588,2,0,Evening
+7589,2,0,Evening
+7590,2,0,Evening
+7591,1,0,8 am peak
+7593,2,0,Evening
+7594,1,0,8 am peak
+7595,3,0,5 pm peak
+7596,1,0,8 am peak
+7597,2,0,Evening
+7598,2,0,Evening
+7599,3,0,5 pm peak
+7600,3,0,5 pm peak
+7601,3,0,5 pm peak
+7602,3,0,5 pm peak
+7603,3,0,5 pm peak
+7604,1,0,8 am peak
+7605,1,0,8 am peak
+7606,2,0,Evening
+7607,1,0,8 am peak
+7608,2,0,Evening
+7609,3,0,5 pm peak
+7610,1,0,8 am peak
+7611,2,0,Evening
+7612,2,0,Evening
+7613,2,0,Evening
+7614,2,0,Evening
+7615,2,0,Evening
+7616,2,0,Evening
+7617,2,0,Evening
+7618,1,0,8 am peak
+7619,3,0,5 pm peak
+7620,1,0,8 am peak
+7621,3,0,5 pm peak
+7622,2,0,Evening
+7623,3,0,5 pm peak
+7624,3,0,5 pm peak
+7625,3,0,5 pm peak
+7626,2,0,Evening
+7627,1,0,8 am peak
+7629,3,0,5 pm peak
+7630,3,0,5 pm peak
+7631,1,0,8 am peak
+7632,3,0,5 pm peak
+7633,1,0,8 am peak
+7634,3,0,5 pm peak
+7635,1,0,8 am peak
+7636,3,0,5 pm peak
+7637,3,0,5 pm peak
+7639,1,0,8 am peak
+7640,1,0,8 am peak
+7641,1,0,8 am peak
+7642,1,0,8 am peak
+7643,1,0,8 am peak
+7644,1,0,8 am peak
+7645,2,0,Evening
+7646,3,0,5 pm peak
+7647,3,0,5 pm peak
+7648,3,0,5 pm peak
+7649,1,0,8 am peak
+7650,3,0,5 pm peak
+7651,3,0,5 pm peak
+7653,3,0,5 pm peak
+7654,1,0,8 am peak
+7655,1,0,8 am peak
+7656,2,0,Evening
+7657,1,0,8 am peak
+7658,3,0,5 pm peak
+7659,3,0,5 pm peak
+7660,2,0,Evening
+7662,1,0,8 am peak
+7663,3,0,5 pm peak
+7664,3,0,5 pm peak
+7665,3,0,5 pm peak
+7666,3,0,5 pm peak
+7667,1,0,8 am peak
+7668,1,0,8 am peak
+7670,3,0,5 pm peak
+7671,1,0,8 am peak
+7675,1,0,8 am peak
+7676,3,0,5 pm peak
+7677,3,0,5 pm peak
+7678,2,0,Evening
+7679,2,0,Evening
+7680,2,0,Evening
+7681,3,0,5 pm peak
+7682,1,0,8 am peak
+7683,2,0,Evening
+7684,3,0,5 pm peak
+7685,3,0,5 pm peak
+7686,3,0,5 pm peak
+7687,2,0,Evening
+7688,3,0,5 pm peak
+7689,1,0,8 am peak
+7691,1,0,8 am peak
+7692,3,0,5 pm peak
+7693,1,0,8 am peak
+7694,3,0,5 pm peak
+7695,1,0,8 am peak
+7696,1,0,8 am peak
+7698,1,0,8 am peak
+7699,1,0,8 am peak
+7700,1,0,8 am peak
+7701,1,0,8 am peak
+7702,1,0,8 am peak
+7703,1,0,8 am peak
+7704,1,0,8 am peak
+7705,1,0,8 am peak
+7706,1,0,8 am peak
+7707,2,0,Evening
+7708,1,0,8 am peak
+7709,1,0,8 am peak
+7710,1,0,8 am peak
+7711,1,0,8 am peak
+7712,1,0,8 am peak
+7713,3,0,5 pm peak
+7715,1,0,8 am peak
+7716,3,0,5 pm peak
+7717,1,0,8 am peak
+7718,1,0,8 am peak
+7719,1,0,8 am peak
+7720,1,0,8 am peak
+7721,3,0,5 pm peak
+7724,1,0,8 am peak
+7725,3,0,5 pm peak
+7728,1,0,8 am peak
+7729,3,0,5 pm peak
+7730,1,0,8 am peak
+7731,1,0,8 am peak
+7732,1,0,8 am peak
+7733,1,0,8 am peak
+7734,1,0,8 am peak
+7736,2,0,Evening
+7737,3,0,5 pm peak
+7738,3,0,5 pm peak
+7739,2,0,Evening
+7741,1,0,8 am peak
+7742,2,0,Evening
+7743,3,0,5 pm peak
+7744,3,0,5 pm peak
+7745,3,0,5 pm peak
+7746,1,0,8 am peak
+7747,3,0,5 pm peak
+7748,1,0,8 am peak
+7749,3,0,5 pm peak
+7750,3,0,5 pm peak
+7751,2,0,Evening
+7752,1,0,8 am peak
+7753,1,0,8 am peak
+7754,1,0,8 am peak
+7755,1,0,8 am peak
+7757,3,0,5 pm peak
+7759,2,0,Evening
+7760,1,0,8 am peak
+7761,1,0,8 am peak
+7762,3,0,5 pm peak
+7765,1,0,8 am peak
+7766,2,0,Evening
+7768,3,0,5 pm peak
+7769,3,0,5 pm peak
+7770,3,0,5 pm peak
+7771,1,0,8 am peak
+7772,3,0,5 pm peak
+7773,3,0,5 pm peak
+7775,2,0,Evening
+7776,3,0,5 pm peak
+7777,1,0,8 am peak
+7778,1,0,8 am peak
+7779,1,0,8 am peak
+7780,1,0,8 am peak
+7781,1,0,8 am peak
+7782,3,0,5 pm peak
+7783,2,0,Evening
+7784,2,0,Evening
+7785,2,0,Evening
+7787,2,0,Evening
+7788,3,0,5 pm peak
+7789,1,0,8 am peak
+7790,1,0,8 am peak
+7791,2,0,Evening
+7792,1,0,8 am peak
+7794,3,0,5 pm peak
+7795,1,0,8 am peak
+7796,1,0,8 am peak
+7798,1,0,8 am peak
+7799,2,0,Evening
+7802,1,0,8 am peak
+7804,1,0,8 am peak
+7805,1,0,8 am peak
+7806,3,0,5 pm peak
+7810,3,0,5 pm peak
+7811,2,0,Evening
+7813,1,0,8 am peak
+7815,1,0,8 am peak
+7816,3,0,5 pm peak
+7817,1,0,8 am peak
+7818,1,0,8 am peak
+7819,1,0,8 am peak
+7820,1,0,8 am peak
+7821,1,0,8 am peak
+7822,3,0,5 pm peak
+7823,1,0,8 am peak
+7824,3,0,5 pm peak
+7826,1,0,8 am peak
+7827,1,0,8 am peak
+7832,2,0,Evening
+7833,2,0,Evening
+7836,1,0,8 am peak
+7838,1,0,8 am peak
+7839,2,0,Evening
+7840,2,0,Evening
+7841,3,0,5 pm peak
+7842,1,0,8 am peak
+7843,2,0,Evening
+7844,3,0,5 pm peak
+7845,1,0,8 am peak
+7846,3,0,5 pm peak
+7848,1,0,8 am peak
+7850,1,0,8 am peak
+7854,3,0,5 pm peak
+7858,3,0,5 pm peak
+7864,3,0,5 pm peak
+7865,1,0,8 am peak
+7866,1,0,8 am peak
+7867,3,0,5 pm peak
+7872,2,0,Evening
+7874,2,0,Evening
+7881,1,0,8 am peak
+7887,1,0,8 am peak
+7889,1,0,8 am peak
+7890,1,0,8 am peak
+7891,3,0,5 pm peak
+7892,1,0,8 am peak
+7893,3,0,5 pm peak
+7894,1,0,8 am peak
+7895,3,0,5 pm peak
+7896,3,0,5 pm peak
+7897,2,0,Evening
+7898,3,0,5 pm peak
+7899,3,0,5 pm peak
+7900,3,0,5 pm peak
+7901,1,0,8 am peak
+7903,1,0,8 am peak
+7904,3,0,5 pm peak
+7905,1,0,8 am peak
+7906,1,0,8 am peak
+7907,1,0,8 am peak
+7909,3,0,5 pm peak
+7910,1,0,8 am peak
+7911,3,0,5 pm peak
+7912,1,0,8 am peak
+7913,3,0,5 pm peak
+7914,3,0,5 pm peak
+7915,3,0,5 pm peak
+7916,3,0,5 pm peak
+7917,3,0,5 pm peak
+7922,1,0,8 am peak
+7924,3,0,5 pm peak
+7925,1,0,8 am peak
+7926,3,0,5 pm peak
+7927,1,0,8 am peak
+7928,3,0,5 pm peak
+7929,2,0,Evening
+7930,1,0,8 am peak
+7932,1,0,8 am peak
+7933,3,0,5 pm peak
+7934,2,0,Evening
+7935,3,0,5 pm peak
+7936,3,0,5 pm peak
+7937,3,0,5 pm peak
+7938,1,0,8 am peak
+7939,2,0,Evening
+7940,1,0,8 am peak
+7941,3,0,5 pm peak
+7942,1,0,8 am peak
+7943,3,0,5 pm peak
+7944,1,0,8 am peak
+7945,1,0,8 am peak
+7946,1,0,8 am peak
+7947,1,0,8 am peak
+7948,1,0,8 am peak
+7949,1,0,8 am peak
+7950,1,0,8 am peak
+7951,1,0,8 am peak
+7952,3,0,5 pm peak
+7953,1,0,8 am peak
+7954,1,0,8 am peak
+7955,1,0,8 am peak
+7957,2,0,Evening
+7966,1,0,8 am peak
+7970,3,0,5 pm peak
+7971,2,0,Evening
+7973,3,0,5 pm peak
+7974,2,0,Evening
+7975,2,0,Evening
+7976,2,0,Evening
+7978,2,0,Evening
+7984,1,0,8 am peak
+7985,2,0,Evening
+7993,1,0,8 am peak
+7996,2,0,Evening
+7997,2,0,Evening
+7998,3,0,5 pm peak
+8000,1,0,8 am peak
+8001,3,0,5 pm peak
+8003,1,0,8 am peak
+8004,3,0,5 pm peak
+8005,1,0,8 am peak
+8006,1,0,8 am peak
+8007,3,0,5 pm peak
+8008,1,0,8 am peak
+8009,1,0,8 am peak
+8011,3,0,5 pm peak
+8012,2,0,Evening
+8013,1,0,8 am peak
+8014,1,0,8 am peak
+8015,2,0,Evening
+8016,1,0,8 am peak
+8018,1,0,8 am peak
+8019,3,0,5 pm peak
+8020,3,0,5 pm peak
+8023,1,0,8 am peak
+8024,2,0,Evening
+8025,3,0,5 pm peak
+8026,3,0,5 pm peak
+8027,3,0,5 pm peak
+8028,3,0,5 pm peak
+8029,2,0,Evening
+8030,3,0,5 pm peak
+8051,3,0,5 pm peak
+8062,3,0,5 pm peak
+8070,3,0,5 pm peak
+8071,3,0,5 pm peak
+8075,2,0,Evening
+8084,3,0,5 pm peak
+8087,1,0,8 am peak
+8096,2,0,Evening
+8118,3,0,5 pm peak
+8146,3,0,5 pm peak
+8147,1,0,8 am peak
+8152,1,0,8 am peak
+8162,1,0,8 am peak
+8163,1,0,8 am peak

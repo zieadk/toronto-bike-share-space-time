@@ -1,0 +1,215 @@
+check,zone,period,metric,value
+covid,Downtown,2019,commuter_index_trip_weighted,0.5176
+covid,Downtown,2019,weekend_share_trip_weighted,0.2445
+covid,Downtown,2019,casual_share_trip_weighted,0.2328
+covid,Downtown,2020,commuter_index_trip_weighted,0.4067
+covid,Downtown,2020,weekend_share_trip_weighted,0.3375
+covid,Downtown,2020,casual_share_trip_weighted,0.3419
+covid,Downtown,2021,commuter_index_trip_weighted,0.4047
+covid,Downtown,2021,weekend_share_trip_weighted,0.3267
+covid,Downtown,2021,casual_share_trip_weighted,0.3902
+covid,Downtown,2022,commuter_index_trip_weighted,0.4255
+covid,Downtown,2022,weekend_share_trip_weighted,0.303
+covid,Downtown,2022,casual_share_trip_weighted,0.6174
+covid,Downtown,2023,commuter_index_trip_weighted,0.4518
+covid,Downtown,2023,weekend_share_trip_weighted,0.2707
+covid,Downtown,2023,casual_share_trip_weighted,0.9352
+covid,Downtown,2024,commuter_index_trip_weighted,0.4644
+covid,Downtown,2024,weekend_share_trip_weighted,0.2587
+covid,Downtown,2024,casual_share_trip_weighted,0.2209
+covid,Downtown,2025,commuter_index_trip_weighted,0.4646
+covid,Downtown,2025,weekend_share_trip_weighted,0.2725
+covid,Downtown,2025,casual_share_trip_weighted,0.2672
+covid,Suburb,2019,commuter_index_trip_weighted,0.4774
+covid,Suburb,2019,weekend_share_trip_weighted,0.3465
+covid,Suburb,2019,casual_share_trip_weighted,0.4805
+covid,Suburb,2020,commuter_index_trip_weighted,0.3672
+covid,Suburb,2020,weekend_share_trip_weighted,0.4416
+covid,Suburb,2020,casual_share_trip_weighted,0.6368
+covid,Suburb,2021,commuter_index_trip_weighted,0.3848
+covid,Suburb,2021,weekend_share_trip_weighted,0.4318
+covid,Suburb,2021,casual_share_trip_weighted,0.6161
+covid,Suburb,2022,commuter_index_trip_weighted,0.4044
+covid,Suburb,2022,weekend_share_trip_weighted,0.4056
+covid,Suburb,2022,casual_share_trip_weighted,0.7938
+covid,Suburb,2023,commuter_index_trip_weighted,0.4314
+covid,Suburb,2023,weekend_share_trip_weighted,0.3579
+covid,Suburb,2023,casual_share_trip_weighted,0.965
+covid,Suburb,2024,commuter_index_trip_weighted,0.435
+covid,Suburb,2024,weekend_share_trip_weighted,0.335
+covid,Suburb,2024,casual_share_trip_weighted,0.4186
+covid,Suburb,2025,commuter_index_trip_weighted,0.4252
+covid,Suburb,2025,weekend_share_trip_weighted,0.3448
+covid,Suburb,2025,casual_share_trip_weighted,0.4428
+covid,All,2019,commuter_index_trip_weighted,0.5168
+covid,All,2019,weekend_share_trip_weighted,0.2466
+covid,All,2019,casual_share_trip_weighted,0.2377
+covid,All,2020,commuter_index_trip_weighted,0.4047
+covid,All,2020,weekend_share_trip_weighted,0.3428
+covid,All,2020,casual_share_trip_weighted,0.3569
+covid,All,2021,commuter_index_trip_weighted,0.4038
+covid,All,2021,weekend_share_trip_weighted,0.3317
+covid,All,2021,casual_share_trip_weighted,0.4009
+covid,All,2022,commuter_index_trip_weighted,0.4248
+covid,All,2022,weekend_share_trip_weighted,0.3064
+covid,All,2022,casual_share_trip_weighted,0.6232
+covid,All,2023,commuter_index_trip_weighted,0.4511
+covid,All,2023,weekend_share_trip_weighted,0.2736
+covid,All,2023,casual_share_trip_weighted,0.9362
+covid,All,2024,commuter_index_trip_weighted,0.4633
+covid,All,2024,weekend_share_trip_weighted,0.2615
+covid,All,2024,casual_share_trip_weighted,0.228
+covid,All,2025,commuter_index_trip_weighted,0.4631
+covid,All,2025,weekend_share_trip_weighted,0.2754
+covid,All,2025,casual_share_trip_weighted,0.2742
+tourism,Downtown,"2019-2021, 2024-2025",pearson_casual_share_vs_attractions,-0.0812
+tourism,Downtown,"2019-2021, 2024-2025",spearman_casual_share_vs_attractions,-0.1214
+tourism,Suburb,"2019-2021, 2024-2025",pearson_casual_share_vs_attractions,0.0896
+tourism,Suburb,"2019-2021, 2024-2025",spearman_casual_share_vs_attractions,0.1197
+tourism,All,"2019-2021, 2024-2025",pearson_casual_share_vs_attractions,-0.2072
+tourism,All,"2019-2021, 2024-2025",spearman_casual_share_vs_attractions,-0.2658
+tourism,All,attractions 0,casual_share_trip_weighted,0.306
+tourism,All,attractions 0,n_station_years,1908.0
+tourism,All,attractions 1-2,casual_share_trip_weighted,0.3034
+tourism,All,attractions 1-2,n_station_years,747.0
+tourism,All,attractions 3-5,casual_share_trip_weighted,0.2702
+tourism,All,attractions 3-5,n_station_years,355.0
+tourism,All,attractions 6+,casual_share_trip_weighted,0.2655
+tourism,All,attractions 6+,n_station_years,611.0
+tourism,Downtown,month 01,pct_of_year_trips_2019_2025,2.6763
+tourism,Downtown,month 02,pct_of_year_trips_2019_2025,2.46
+tourism,Downtown,month 03,pct_of_year_trips_2019_2025,4.0146
+tourism,Downtown,month 04,pct_of_year_trips_2019_2025,5.702
+tourism,Downtown,month 05,pct_of_year_trips_2019_2025,9.633
+tourism,Downtown,month 06,pct_of_year_trips_2019_2025,12.0701
+tourism,Downtown,month 07,pct_of_year_trips_2019_2025,14.0691
+tourism,Downtown,month 08,pct_of_year_trips_2019_2025,14.4748
+tourism,Downtown,month 09,pct_of_year_trips_2019_2025,13.3661
+tourism,Downtown,month 10,pct_of_year_trips_2019_2025,10.8253
+tourism,Downtown,month 11,pct_of_year_trips_2019_2025,7.0354
+tourism,Downtown,month 12,pct_of_year_trips_2019_2025,3.6734
+tourism,Downtown,Jun-Sep,pct_of_year_trips_2019_2025,53.98
+tourism,Suburb,month 01,pct_of_year_trips_2019_2025,1.269
+tourism,Suburb,month 02,pct_of_year_trips_2019_2025,1.1745
+tourism,Suburb,month 03,pct_of_year_trips_2019_2025,2.7688
+tourism,Suburb,month 04,pct_of_year_trips_2019_2025,5.7932
+tourism,Suburb,month 05,pct_of_year_trips_2019_2025,12.3933
+tourism,Suburb,month 06,pct_of_year_trips_2019_2025,14.2399
+tourism,Suburb,month 07,pct_of_year_trips_2019_2025,16.8058
+tourism,Suburb,month 08,pct_of_year_trips_2019_2025,16.3324
+tourism,Suburb,month 09,pct_of_year_trips_2019_2025,13.5005
+tourism,Suburb,month 10,pct_of_year_trips_2019_2025,9.0797
+tourism,Suburb,month 11,pct_of_year_trips_2019_2025,4.743
+tourism,Suburb,month 12,pct_of_year_trips_2019_2025,1.9001
+tourism,Suburb,Jun-Sep,pct_of_year_trips_2019_2025,60.8786
+tourism,All,month 01,pct_of_year_trips_2019_2025,2.6238
+tourism,All,month 02,pct_of_year_trips_2019_2025,2.4121
+tourism,All,month 03,pct_of_year_trips_2019_2025,3.9682
+tourism,All,month 04,pct_of_year_trips_2019_2025,5.7054
+tourism,All,month 05,pct_of_year_trips_2019_2025,9.7359
+tourism,All,month 06,pct_of_year_trips_2019_2025,12.1509
+tourism,All,month 07,pct_of_year_trips_2019_2025,14.1711
+tourism,All,month 08,pct_of_year_trips_2019_2025,14.5441
+tourism,All,month 09,pct_of_year_trips_2019_2025,13.3711
+tourism,All,month 10,pct_of_year_trips_2019_2025,10.7602
+tourism,All,month 11,pct_of_year_trips_2019_2025,6.95
+tourism,All,month 12,pct_of_year_trips_2019_2025,3.6073
+tourism,All,Jun-Sep,pct_of_year_trips_2019_2025,54.2372
+business,Downtown,2019,n_stations,443.0
+business,Downtown,2019,trips,2372432.0
+business,Downtown,2019,trips_per_station_per_active_day,16.575
+business,Downtown,2019,median_station_trips_per_active_day,13.4795
+business,Downtown,2020,n_stations,528.0
+business,Downtown,2020,trips,2754788.0
+business,Downtown,2020,trips_per_station_per_active_day,15.5867
+business,Downtown,2020,median_station_trips_per_active_day,11.6757
+business,Downtown,2021,n_stations,543.0
+business,Downtown,2021,trips,3394615.0
+business,Downtown,2021,trips_per_station_per_active_day,17.5643
+business,Downtown,2021,median_station_trips_per_active_day,12.6548
+business,Downtown,2022,n_stations,569.0
+business,Downtown,2022,trips,4456040.0
+business,Downtown,2022,trips_per_station_per_active_day,22.6051
+business,Downtown,2022,median_station_trips_per_active_day,17.789
+business,Downtown,2023,n_stations,611.0
+business,Downtown,2023,trips,5512751.0
+business,Downtown,2023,trips_per_station_per_active_day,27.301
+business,Downtown,2023,median_station_trips_per_active_day,20.5589
+business,Downtown,2024,n_stations,628.0
+business,Downtown,2024,trips,6684492.0
+business,Downtown,2024,trips_per_station_per_active_day,30.4236
+business,Downtown,2024,median_station_trips_per_active_day,24.5915
+business,Downtown,2025,n_stations,670.0
+business,Downtown,2025,trips,7481988.0
+business,Downtown,2025,trips_per_station_per_active_day,32.5961
+business,Downtown,2025,median_station_trips_per_active_day,25.8123
+business,Suburb,2019,n_stations,21.0
+business,Suburb,2019,trips,48179.0
+business,Suburb,2019,trips_per_station_per_active_day,7.8762
+business,Suburb,2019,median_station_trips_per_active_day,2.8343
+business,Suburb,2020,n_stations,80.0
+business,Suburb,2020,trips,148271.0
+business,Suburb,2020,trips_per_station_per_active_day,8.3665
+business,Suburb,2020,median_station_trips_per_active_day,4.4005
+business,Suburb,2021,n_stations,83.0
+business,Suburb,2021,trips,168353.0
+business,Suburb,2021,trips_per_station_per_active_day,5.7543
+business,Suburb,2021,median_station_trips_per_active_day,3.6795
+business,Suburb,2022,n_stations,111.0
+business,Suburb,2022,trips,152970.0
+business,Suburb,2022,trips_per_station_per_active_day,4.8485
+business,Suburb,2022,median_station_trips_per_active_day,2.3808
+business,Suburb,2023,n_stations,202.0
+business,Suburb,2023,trips,186600.0
+business,Suburb,2023,trips_per_station_per_active_day,3.827
+business,Suburb,2023,median_station_trips_per_active_day,1.6474
+business,Suburb,2024,n_stations,250.0
+business,Suburb,2024,trips,249979.0
+business,Suburb,2024,trips_per_station_per_active_day,3.1632
+business,Suburb,2024,median_station_trips_per_active_day,1.7637
+business,Suburb,2025,n_stations,375.0
+business,Suburb,2025,trips,310035.0
+business,Suburb,2025,trips_per_station_per_active_day,3.0662
+business,Suburb,2025,median_station_trips_per_active_day,1.4423
+business,All,2019,n_stations,464.0
+business,All,2019,trips,2420611.0
+business,All,2019,trips_per_station_per_active_day,16.2185
+business,All,2019,median_station_trips_per_active_day,12.8491
+business,All,2020,n_stations,608.0
+business,All,2020,trips,2903059.0
+business,All,2020,trips_per_station_per_active_day,14.9287
+business,All,2020,median_station_trips_per_active_day,10.1448
+business,All,2021,n_stations,626.0
+business,All,2021,trips,3562968.0
+business,All,2021,trips_per_station_per_active_day,16.0115
+business,All,2021,median_station_trips_per_active_day,10.7862
+business,All,2022,n_stations,680.0
+business,All,2022,trips,4609010.0
+business,All,2022,trips_per_station_per_active_day,20.1553
+business,All,2022,median_station_trips_per_active_day,13.4137
+business,All,2023,n_stations,813.0
+business,All,2023,trips,5699351.0
+business,All,2023,trips_per_station_per_active_day,22.7352
+business,All,2023,median_station_trips_per_active_day,12.1616
+business,All,2024,n_stations,878.0
+business,All,2024,trips,6934471.0
+business,All,2024,trips_per_station_per_active_day,23.2123
+business,All,2024,median_station_trips_per_active_day,13.3798
+business,All,2025,n_stations,1045.0
+business,All,2025,trips,7792023.0
+business,All,2025,trips_per_station_per_active_day,23.5657
+business,All,2025,median_station_trips_per_active_day,11.0712
+business,Suburb,2019,pct_of_stations,4.5259
+business,Suburb,2019,pct_of_trips,1.9904
+business,Suburb,2020,pct_of_stations,13.1579
+business,Suburb,2020,pct_of_trips,5.1074
+business,Suburb,2021,pct_of_stations,13.2588
+business,Suburb,2021,pct_of_trips,4.7251
+business,Suburb,2022,pct_of_stations,16.3235
+business,Suburb,2022,pct_of_trips,3.3189
+business,Suburb,2023,pct_of_stations,24.8462
+business,Suburb,2023,pct_of_trips,3.2741
+business,Suburb,2024,pct_of_stations,28.4738
+business,Suburb,2024,pct_of_trips,3.6049
+business,Suburb,2025,pct_of_stations,35.8852
+business,Suburb,2025,pct_of_trips,3.9789

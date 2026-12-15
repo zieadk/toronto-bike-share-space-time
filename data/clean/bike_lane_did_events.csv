@@ -1,0 +1,29 @@
+ring,measure,event,n_treated,n_comparison,treated_growth_pct,comparison_growth_pct,effect_pct,ci_low_pct,ci_high_pct
+300m-1km,mean monthly trips,Bloor 2020,12,44,26.82,25.91,0.72,-12.39,15.81
+300m-1km,mean monthly trips,Bloor 2022,2,24,121.06,71.06,29.23,9.33,52.76
+300m-1km,mean monthly trips,Bloor 2023,5,7,18.49,31.56,-9.93,-34.28,23.44
+300m-1km,mean monthly trips,University 2020,12,50,-18.4,1.47,-19.58,-33.68,-2.49
+300m-1km,mean monthly trips,University 2022,11,28,22.03,26.24,-3.34,-57.2,118.3
+300m-1km,mean monthly trips,University 2024,3,19,22.01,24.42,-1.94,-36.35,51.09
+300m-1km,mean monthly trips,Yonge 2021,5,23,32.45,43.04,-7.4,-34.27,30.44
+300m-1km,trips per active day,Bloor 2020,12,44,26.79,25.84,0.76,-12.36,15.84
+300m-1km,trips per active day,Bloor 2022,2,24,121.06,71.06,29.23,9.33,52.76
+300m-1km,trips per active day,Bloor 2023,5,7,18.16,31.2,-9.93,-34.28,23.44
+300m-1km,trips per active day,University 2020,12,50,-18.4,1.46,-19.58,-33.67,-2.48
+300m-1km,trips per active day,University 2022,11,28,54.58,46.96,5.18,-34.47,68.84
+300m-1km,trips per active day,University 2024,3,19,22.01,24.42,-1.94,-36.35,51.09
+300m-1km,trips per active day,Yonge 2021,5,23,30.56,43.43,-8.97,-34.1,25.74
+1-3km,mean monthly trips,Bloor 2020,12,121,26.82,7.92,17.51,3.42,33.52
+1-3km,mean monthly trips,Bloor 2022,2,112,121.06,57.2,40.62,22.82,60.99
+1-3km,mean monthly trips,Bloor 2023,5,44,18.49,20.77,-1.89,-24.07,26.77
+1-3km,mean monthly trips,University 2020,12,83,-18.4,12.66,-27.57,-39.51,-13.27
+1-3km,mean monthly trips,University 2022,11,127,22.03,62.59,-24.95,-63.46,54.14
+1-3km,mean monthly trips,University 2024,3,148,22.01,16.22,4.99,-31.84,61.7
+1-3km,mean monthly trips,Yonge 2021,5,114,32.45,60.57,-17.51,-39.38,12.24
+1-3km,trips per active day,Bloor 2020,12,121,26.79,7.88,17.53,3.45,33.53
+1-3km,trips per active day,Bloor 2022,2,112,121.06,59.04,39.0,21.52,58.99
+1-3km,trips per active day,Bloor 2023,5,44,18.16,21.24,-2.53,-24.47,25.77
+1-3km,trips per active day,University 2020,12,83,-18.4,12.72,-27.61,-39.52,-13.35
+1-3km,trips per active day,University 2022,11,127,54.58,67.87,-7.92,-40.28,42.0
+1-3km,trips per active day,University 2024,3,148,22.01,13.36,7.64,-29.76,64.95
+1-3km,trips per active day,Yonge 2021,5,114,30.56,63.84,-20.31,-40.1,6.01

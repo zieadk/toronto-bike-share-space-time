@@ -1,0 +1,47 @@
+Station-year labels (min 100 trips per station-year)
+
+% of labelled station-years by zone:
+label     commuter  leisure  mixed
+zone                              
+Downtown      37.7     27.1   35.2
+Suburb        12.2     56.9   30.9
+
+% by zone and year:
+label          commuter  leisure  mixed
+zone     year                          
+Downtown 2019      33.0     31.0   37.0
+         2020      38.0     30.0   33.0
+         2021      35.0     27.0   38.0
+         2022      36.0     31.0   33.0
+         2023      35.0     26.0   40.0
+         2024      41.0     24.0   35.0
+         2025      45.0     23.0   33.0
+Suburb   2019      19.0     57.0   24.0
+         2020       8.0     61.0   31.0
+         2021       9.0     65.0   27.0
+         2022      17.0     47.0   36.0
+         2023      15.0     53.0   32.0
+         2024      12.0     57.0   31.0
+         2025      11.0     58.0   31.0
+
+Yearly medians used:
+      commuter_index  weekend_share
+year                               
+2019          0.5224         0.2506
+2020          0.4087         0.3191
+2021          0.4068         0.3140
+2022          0.4338         0.3000
+2023          0.4530         0.2798
+2024          0.4558         0.2725
+2025          0.4509         0.2854
+
+Unlabelled (too few trips): 220 of 5114 station-years
+
+Station labels (most common over each station's years):
+label     commuter  leisure  mixed   All
+zone                                    
+Downtown       263      175    284   722
+Suburb          23      168    118   309
+All            286      343    402  1031
+
+TSC input: 876 stations with >= 1000 trips, 24 hourly steps, 21024 rows

@@ -1,0 +1,12 @@
+variable,vif_all_candidates,vif_model2
+log_lane,1.09,1.08
+log_transit,1.37,1.36
+log_popdens,2.0,1.81
+log_income,3.02,1.98
+suburb,3.59,2.67
+n_stations_500m,4.03,3.97
+log_attractions,3.83,3.29
+log_green,1.12,1.11
+pct_bicycle,1.96,1.93
+pct_work_home,6.01,
+nia,1.93,1.57

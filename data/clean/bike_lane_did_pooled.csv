@@ -1,0 +1,9 @@
+ring,measure,events,n_treated,n_obs,n_stations,effect_pct,ci_low_pct,ci_high_pct,p
+300m-1km,mean monthly trips,all 7 events,50,245,162,-6.311,-21.961,12.478,0.485
+300m-1km,mean monthly trips,installed 2022+ (after COVID),21,99,86,-0.983,-35.536,52.091,0.964
+300m-1km,trips per active day,all 7 events,50,245,162,-4.835,-16.111,7.956,0.441
+300m-1km,trips per active day,installed 2022+ (after COVID),21,99,86,3.447,-20.303,34.275,0.799
+1-3km,mean monthly trips,all 7 events,50,802,382,-9.812,-24.573,7.838,0.257
+1-3km,mean monthly trips,installed 2022+ (after COVID),21,455,288,-10.559,-38.789,30.691,0.564
+1-3km,trips per active day,all 7 events,50,802,382,-5.938,-16.99,6.585,0.337
+1-3km,trips per active day,installed 2022+ (after COVID),21,455,288,-0.443,-21.468,26.213,0.971

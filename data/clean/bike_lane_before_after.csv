@@ -1,0 +1,9 @@
+corridor,install_year,segments,before_year,after_year,n_treated,n_comparison,other_new_segments_in_window,excluded_stations_near_them,treated_before,treated_after,comparison_before,comparison_after,did_trips_per_month,treated_growth_pct,comparison_growth_pct,did_growth_pct_points
+Bloor St W,2020,Dundas St W to Runnymede Rd / Resurrection Rd to Beamish Dr / Shaw St to Salem Ave / Bloor St E/Yonge St to Avenue Rd/Queen's Park / Bartlett Ave to Symington Ave,2019,2021,12,44,112,29,254.0,332.3,428.3,522.8,-16.3,30.8,22.1,8.7
+Bloor St W,2022,Symington Ave to Dundas St W / Salem Ave to Bartlett Ave,2021,2023,2,24,144,8,271.4,603.7,257.3,450.2,139.4,122.4,75.0,47.5
+Bloor St W,2023,Runnymede Rd to Aberfoyle Cres/Gardenvale Rd,2022,2024,5,7,183,0,188.3,231.2,208.7,264.8,-13.3,22.8,26.9,-4.1
+Bloor St W,2024,Aberfoyle Cres/Gardenvale Rd to Resurrection Rd,2023,2025,0,0,132,1,,,,,,,,
+University Ave,2020,Adelaide St W to Dundas St W / Dundas St W to College St,2019,2021,12,50,115,26,786.1,664.9,801.0,833.7,-153.9,-15.4,4.1,-19.5
+University Ave,2022,Wellington St W to Adelaide St W,2021,2023,11,28,145,32,561.4,969.4,1042.6,1549.1,-98.6,72.7,48.6,24.1
+University Ave,2024,84 M S Wellington St W to Wellington St W,2023,2025,3,19,132,41,1569.5,1585.5,1670.3,2058.6,-372.3,1.0,23.2,-22.2
+Yonge St,2021,Hayden St to Chaplin Cres/Davisville Ave,2020,2022,5,23,158,24,225.8,307.2,554.2,911.1,-275.5,36.0,64.4,-28.4

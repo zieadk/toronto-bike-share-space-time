@@ -1,0 +1,14 @@
+Bike Share Toronto preprocessing report, 2019-2025
+Trip rows read: 34,025,231
+Note (missing end station (kept, not in end counts)): 23,125
+Dropped (missing start station id): 256
+Dropped (bad timestamp): 0
+Dropped (under 60 s): 95,713
+Dropped (over 24 h): 5,403
+Dropped (duplicate trip id): 0
+Station locations from the current feed: 986; from archived feeds: 118
+Stations in no feed, current or archived (no coordinates): 13 stations, 2,366 trips dropped
+Trips kept in station_month: 33,921,493
+Stations in stations_2952.csv: 1,104 (324 open for the full period)
+Coordinates: EPSG:2952 NAD83(CSRS) / MTM zone 10, metres (x_2952, y_2952)
+Unmatched station IDs: [7218, 7219, 7393, 7394, 7511, 7532, 7573, 7714, 7722, 7793, 8067, 8072, 8132]
